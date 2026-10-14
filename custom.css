@@ -1,0 +1,391 @@
+/* ====================================================================
+   NeuroForge Custom CSS - Modern Navy & Violet EdTech Design System
+   ==================================================================== */
+
+:root {
+  --primary-navy: #0F172A;
+  --secondary-navy: #1E293B;
+  --accent-violet: #6366F1;
+  --accent-purple: #8B5CF6;
+  --accent-indigo: #4F46E5;
+  --bg-light: #F8FAFC;
+  --surface-card: #FFFFFF;
+  --border-color: #E2E8F0;
+  --text-main: #0F172A;
+  --text-muted: #64748B;
+  --status-mastered: #10B981;
+  --status-progress: #6366F1;
+  --status-revision: #F59E0B;
+  --status-danger: #EF4444;
+}
+
+/* Global Font and Container Improvements */
+.main .block-container {
+  padding-top: 2rem;
+  padding-bottom: 3rem;
+  max-width: 1200px;
+}
+
+/* App Header Banner */
+.nf-brand-header {
+  background: linear-gradient(135deg, #0F172A 0%, #1E293B 60%, #312E81 100%);
+  padding: 1.5rem 2rem;
+  border-radius: 14px;
+  color: #FFFFFF;
+  margin-bottom: 1.8rem;
+  box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.15);
+  border: 1px solid rgba(99, 102, 241, 0.2);
+}
+
+.nf-brand-title {
+  font-size: 1.9rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: linear-gradient(90deg, #FFFFFF 0%, #E0E7FF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.nf-brand-tagline {
+  font-size: 0.95rem;
+  color: #94A3B8;
+  margin-top: 0.35rem;
+  margin-bottom: 0;
+  font-weight: 500;
+}
+
+/* Metric / Stat Card */
+.nf-stat-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  padding: 1.2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.nf-stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.07);
+}
+
+.nf-stat-label {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #64748B;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.nf-stat-value {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #0F172A;
+  line-height: 1.2;
+}
+
+.nf-stat-sub {
+  font-size: 0.78rem;
+  color: #94A3B8;
+  margin-top: 0.35rem;
+}
+
+/* Action Recommendation Banner */
+.nf-action-banner {
+  background: linear-gradient(135deg, #EEF2FF 0%, #F5F3FF 100%);
+  border-left: 4px solid #6366F1;
+  border-radius: 0 12px 12px 0;
+  padding: 1.2rem 1.5rem;
+  margin-bottom: 1.8rem;
+  box-shadow: 0 2px 6px rgba(99, 102, 241, 0.08);
+}
+
+.nf-action-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #1E1B4B;
+  margin-bottom: 0.3rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.nf-action-desc {
+  font-size: 0.9rem;
+  color: #3730A3;
+  margin: 0;
+  line-height: 1.45;
+}
+
+/* Badges */
+.nf-badge {
+  display: inline-block;
+  padding: 0.25rem 0.65rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.nf-badge-mastered {
+  background-color: #DEF7EC;
+  color: #03543F;
+  border: 1px solid #BCF0DA;
+}
+
+.nf-badge-progress {
+  background-color: #E0E7FF;
+  color: #3730A3;
+  border: 1px solid #C7D2FE;
+}
+
+.nf-badge-revision {
+  background-color: #FEF3C7;
+  color: #92400E;
+  border: 1px solid #FDE68A;
+}
+
+.nf-badge-notstarted {
+  background-color: #F1F5F9;
+  color: #475569;
+  border: 1px solid #E2E8F0;
+}
+
+/* Topic Node Cards in Learning Path */
+.nf-path-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+  position: relative;
+}
+
+.nf-path-card-active {
+  border: 2px solid #6366F1;
+  background: #FAFAFF;
+  box-shadow: 0 4px 14px rgba(99, 102, 241, 0.12);
+}
+
+.nf-path-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.6rem;
+}
+
+.nf-path-step {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #6366F1;
+  text-transform: uppercase;
+}
+
+.nf-path-name {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #0F172A;
+  margin: 0;
+}
+
+/* Knowledge Gap Alert Box */
+.nf-gap-box {
+  background: #FFFBEB;
+  border: 1px solid #FDE68A;
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 0.8rem;
+}
+
+.nf-gap-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #92400E;
+  margin-bottom: 0.25rem;
+}
+
+.nf-gap-text {
+  font-size: 0.85rem;
+  color: #78350F;
+  margin: 0;
+}
+
+/* Code block highlight tweak */
+pre code {
+  font-family: 'Fira Code', 'Consolas', 'Courier New', monospace !important;
+  border-radius: 8px !important;
+}
+
+/* ====================================================================
+   Sidebar Custom Styling & High-Contrast Navigation
+   ==================================================================== */
+
+section[data-testid="stSidebar"] {
+  background-color: #0F172A !important;
+  color: #F8FAFC !important;
+}
+
+/* Ensure all sidebar base text and paragraphs are crisp and readable */
+section[data-testid="stSidebar"] p,
+section[data-testid="stSidebar"] span,
+section[data-testid="stSidebar"] label,
+section[data-testid="stSidebar"] .stMarkdown p {
+  color: #E2E8F0 !important;
+}
+
+/* Sidebar Headings & Captions */
+section[data-testid="stSidebar"] [data-testid="stCaptionContainer"],
+section[data-testid="stSidebar"] [data-testid="stCaptionContainer"] p,
+section[data-testid="stSidebar"] .stCaption {
+  color: #94A3B8 !important;
+  font-size: 0.75rem !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.08em !important;
+}
+
+section[data-testid="stSidebar"] hr {
+  border-color: #1E293B !important;
+  margin: 1rem 0 !important;
+}
+
+/* ====================================================================
+   Radio Navigation Component - High-Contrast Labels & Active State
+   ==================================================================== */
+
+/* Radio widget container */
+section[data-testid="stSidebar"] div[data-testid="stRadio"] {
+  background: transparent !important;
+}
+
+/* Redundant widget label */
+section[data-testid="stSidebar"] div[data-testid="stRadio"] > label,
+section[data-testid="stSidebar"] div[data-testid="stRadio"] [data-testid="stWidgetLabel"],
+section[data-testid="stSidebar"] div[data-testid="stRadio"] [data-testid="stWidgetLabel"] p {
+  color: #94A3B8 !important;
+  font-size: 0.75rem !important;
+  font-weight: 600 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.05em !important;
+}
+
+/* Group container of radio options */
+section[data-testid="stSidebar"] div[data-testid="stRadio"] div[role="radiogroup"] {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 0.35rem !important;
+  width: 100% !important;
+}
+
+/* Individual Radio Option Row */
+section[data-testid="stSidebar"] div[data-testid="stRadio"] label[data-baseweb="radio"],
+section[data-testid="stSidebar"] div[data-testid="stRadio"] label {
+  background-color: transparent !important;
+  color: #E2E8F0 !important;
+  padding: 0.5rem 0.75rem !important;
+  border-radius: 8px !important;
+  cursor: pointer !important;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  display: flex !important;
+  align-items: center !important;
+  margin: 0 !important;
+  width: 100% !important;
+  border: 1px solid transparent !important;
+}
+
+/* Hover state on radio option */
+section[data-testid="stSidebar"] div[data-testid="stRadio"] label[data-baseweb="radio"]:hover,
+section[data-testid="stSidebar"] div[data-testid="stRadio"] label:hover {
+  background-color: rgba(99, 102, 241, 0.15) !important;
+  border-color: rgba(99, 102, 241, 0.3) !important;
+}
+
+section[data-testid="stSidebar"] div[data-testid="stRadio"] label:hover p,
+section[data-testid="stSidebar"] div[data-testid="stRadio"] label:hover span,
+section[data-testid="stSidebar"] div[data-testid="stRadio"] label:hover div {
+  color: #FFFFFF !important;
+}
+
+/* Force light high-contrast text on all radio label text elements */
+section[data-testid="stSidebar"] div[data-testid="stRadio"] label div[data-testid="stMarkdownContainer"],
+section[data-testid="stSidebar"] div[data-testid="stRadio"] label div[data-testid="stMarkdownContainer"] p,
+section[data-testid="stSidebar"] div[data-testid="stRadio"] label span,
+section[data-testid="stSidebar"] div[data-testid="stRadio"] label p,
+section[data-testid="stSidebar"] label[data-baseweb="radio"] div[data-testid="stMarkdownContainer"] p,
+section[data-testid="stSidebar"] label[data-baseweb="radio"] p,
+section[data-testid="stSidebar"] label[data-baseweb="radio"] span,
+section[data-testid="stSidebar"] label[data-baseweb="radio"] div:last-child {
+  color: #F1F5F9 !important;
+  font-size: 0.95rem !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.01em !important;
+  line-height: 1.4 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  display: inline-block !important;
+}
+
+/* Active / Selected Radio Item */
+section[data-testid="stSidebar"] div[data-testid="stRadio"] label[data-checked="true"],
+section[data-testid="stSidebar"] label[data-baseweb="radio"]:has(input:checked) {
+  background: linear-gradient(90deg, rgba(99, 102, 241, 0.3) 0%, rgba(99, 102, 241, 0.1) 100%) !important;
+  border-left: 3px solid #6366F1 !important;
+  border-top: 1px solid rgba(99, 102, 241, 0.3) !important;
+  border-right: 1px solid rgba(99, 102, 241, 0.3) !important;
+  border-bottom: 1px solid rgba(99, 102, 241, 0.3) !important;
+}
+
+section[data-testid="stSidebar"] div[data-testid="stRadio"] label[data-checked="true"] p,
+section[data-testid="stSidebar"] div[data-testid="stRadio"] label[data-checked="true"] span,
+section[data-testid="stSidebar"] label[data-baseweb="radio"]:has(input:checked) p,
+section[data-testid="stSidebar"] label[data-baseweb="radio"]:has(input:checked) span,
+section[data-testid="stSidebar"] label[data-baseweb="radio"]:has(input:checked) div[data-testid="stMarkdownContainer"] p {
+  color: #FFFFFF !important;
+  font-weight: 700 !important;
+}
+
+/* Radio button icon circle accent */
+section[data-testid="stSidebar"] div[data-testid="stRadio"] input[type="radio"]:checked + div,
+section[data-testid="stSidebar"] label[data-baseweb="radio"] div[aria-hidden="true"] {
+  border-color: #6366F1 !important;
+}
+
+/* ====================================================================
+   Sidebar Other Form Controls (Selectbox, Inputs, Expander)
+   ==================================================================== */
+
+/* Selectbox label */
+section[data-testid="stSidebar"] div[data-testid="stSelectbox"] label,
+section[data-testid="stSidebar"] div[data-testid="stSelectbox"] label p {
+  color: #CBD5E1 !important;
+  font-size: 0.85rem !important;
+  font-weight: 600 !important;
+}
+
+/* Expander in sidebar */
+section[data-testid="stSidebar"] [data-testid="stExpander"] {
+  background-color: rgba(30, 41, 59, 0.5) !important;
+  border: 1px solid #334155 !important;
+  border-radius: 8px !important;
+}
+
+section[data-testid="stSidebar"] [data-testid="stExpander"] summary,
+section[data-testid="stSidebar"] [data-testid="stExpander"] summary span,
+section[data-testid="stSidebar"] [data-testid="stExpander"] summary p {
+  color: #E2E8F0 !important;
+  font-weight: 600 !important;
+}
+
+section[data-testid="stSidebar"] [data-testid="stTextInput"] label,
+section[data-testid="stSidebar"] [data-testid="stTextInput"] label p {
+  color: #CBD5E1 !important;
+}

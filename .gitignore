@@ -1,0 +1,42 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# SQLite Database & local session data
+# (Database schema and demo profiles are auto-generated on startup by app.py)
+*.db
+*.sqlite3
+
+# Environment variables & secrets
+.env
+.env.local
+*.env
+!.env.example
+
+# Streamlit local credentials & secrets
+.streamlit/secrets.toml
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Operating System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing & Coverage artifacts
+.pytest_cache/
+.coverage
+htmlcov/
