@@ -6,6 +6,11 @@ NeuroForge is an intelligent, adaptive educational technology platform engineere
 
 ---
 
+## Live Deployments
+- **Serverpod Cloud API:** https://neuroforge-cloud.api.serverpod.space/
+- **Serverpod Cloud Web:** https://neuroforge-cloud.serverpod.space/
+- **Streamlit Frontend:** <https://neuroforge-ai-learning-ab9snfaps4kuvrsbhpkmsn.streamlit.app/>
+
 ## 🌟 Core Features & Highlights
 
 1. **Empirical Diagnostic Assessment**
