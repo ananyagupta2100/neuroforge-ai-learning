@@ -1,0 +1,30 @@
+services:
+  # Development services
+  postgres:
+    image: ghcr.io/serverpod/postgres:16
+    ports:
+      - "8090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: neuroforge_cloud
+      POSTGRES_PASSWORD: "WbafvzaHEs9W-dCDGbNuRlr53yLQ8R9d"
+    volumes:
+      - neuroforge_cloud_data:/var/lib/postgresql/data
+
+
+  # Test services
+  postgres_test:
+    image: ghcr.io/serverpod/postgres:16
+    ports:
+      - "9090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: neuroforge_cloud_test
+      POSTGRES_PASSWORD: "dnf1twOgOU0VGSD5txaTDI4tI0wSFrI7"
+    volumes:
+      - neuroforge_cloud_test_data:/var/lib/postgresql/data
+
+
+volumes:
+  neuroforge_cloud_data:
+  neuroforge_cloud_test_data:
