@@ -49,9 +49,8 @@ def generate_ai_response(
                 return _call_gemini_api(user_prompt, student_profile, weak_topics, key)
             elif "openai" in api_provider.lower() or key.startswith("sk-"):
                 return _call_openai_api(user_prompt, student_profile, weak_topics, key)
-        except Exception:
-            # On any connection or quota failure, gracefully fall back to offline engine
-            pass
+        except Exception as e:
+            return f"⚠️ Gemini API Error: {e}"
 
     # 2. High-precision Contextual Offline Engine
     return _generate_offline_pedagogical_response(user_prompt, student_profile, weak_topics)
