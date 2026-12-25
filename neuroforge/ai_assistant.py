@@ -346,7 +346,7 @@ def _generate_offline_pedagogical_response(
 
 def _call_gemini_api(prompt: str, profile: Dict[str, Any], weak_topics: List[str], api_key: str) -> str:
     """Call Google Gemini REST API."""
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={api_key}"
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key={api_key}"
     headers = {"Content-Type": "application/json"}
     
     context_str = f"Student Name: {profile.get('name')}, Knowledge Level: {profile.get('knowledge_level')}, Learning Goal: {profile.get('learning_goal')}, Diagnosed Weak Topics: {', '.join(weak_topics)}."
@@ -361,10 +361,7 @@ def _call_gemini_api(prompt: str, profile: Dict[str, Any], weak_topics: List[str
         ],
         "generationConfig": {
             "temperature": 0.4,
-            "maxOutputTokens": 2048,
-            "thinkingConfig": {
-                "thinkingBudget": 0
-            }
+            "maxOutputTokens": 2048
         }
     }
     
