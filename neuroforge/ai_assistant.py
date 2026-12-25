@@ -361,11 +361,14 @@ def _call_gemini_api(prompt: str, profile: Dict[str, Any], weak_topics: List[str
         ],
         "generationConfig": {
             "temperature": 0.4,
-            "maxOutputTokens": 800
+            "maxOutputTokens": 2048,
+            "thinkingConfig": {
+                "thinkingBudget": 0
+            }
         }
     }
     
-    resp = requests.post(url, headers=headers, json=payload, timeout=8)
+    resp = requests.post(url, headers=headers, json=payload, timeout=30)
     if resp.status_code == 200:
         data = resp.json()
         candidates = data.get("candidates", [])
