@@ -36,6 +36,12 @@ def generate_ai_response(
         weak_topics = []
 
     # 1. Attempt External LLM if API Key is supplied
+    if not api_key:
+        try:
+            import streamlit as st
+            api_key = st.secrets.get("GEMINI_API_KEY")
+        except Exception:
+            pass
     key = api_key or os.getenv("GEMINI_API_KEY") or os.getenv("OPENAI_API_KEY")
     if key and len(key.strip()) > 8:
         try:
